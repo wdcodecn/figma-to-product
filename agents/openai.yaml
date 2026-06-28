@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma To Product"
+  short_description: "Turn Figma MCP exports into polished apps"
+  default_prompt: "Use $figma-to-product to convert this Figma design into a polished frontend project."
